@@ -1,0 +1,544 @@
+@charset "UTF-8";
+
+@media all and (max-width: 1600px) {
+
+}
+
+@media all and (max-width: 1240px) {
+    main {
+        max-width: 1600px;
+    }
+    sec .cont-wrap {
+        max-width: 1024px;
+    }
+    .title {
+        font-size:40px;
+    }
+    .tt {
+        font-size:40px;
+    }
+    .sub-tt {
+        font-size:32px;
+    }
+    .desc {
+        font-size:20px;
+    }
+    .btn {
+    }
+    .btn-inquiry {
+        width: 200px;
+        height: 56px;
+        font-size:20px;
+    }
+    .btn-inquiry:hover {
+    }
+    .btn-more {
+        width: 200px;
+        height: 56px;
+        font-size:20px;
+    }
+    .btn-more:hover {
+    }
+
+    .main-sec .title-wrap .sub-tt {
+        font-size:28px;
+    }
+    .about-sec {
+
+    }
+    .about-sec .content1 .inquiry-wrap .sub-tt {
+        font-size:28px;
+    }
+    .about-sec .content1 .inquiry-wrap .sub-tt {
+        margin:0 auto 96px;
+    }
+    .about-sec .message-txt-wrap {
+        gap:40px;
+        min-width:3600px;
+    }
+    .about-sec .message-txt-wrap .txt {
+        font-size:108px;
+    }
+    .service-sec {
+
+    }
+    .service-sec .list-item {
+        gap:0 40px;
+    }
+    .service-sec .list-item .item:nth-child(2n) {
+        margin:100px 0 0 0;
+    }
+    .service-sec .list-item .item:nth-child(3) {
+        margin:-40px 0 0 0;
+    }
+    .service-sec .list-item .item:nth-child(4) {
+        margin:50px 0 0 0;
+    }
+    .pricing-sec {
+
+    }
+    .pricing-sec .list-item {
+        gap:40px 80px;
+    }
+    .pricing-sec .list-item .item {
+        width: calc(100% / 2 - 80px / 2 * 1);
+    }
+    .pricing-sec .list-item .item .service-name {
+        margin:0 auto 32px;
+        font-size: 24px;
+    }
+    .pricing-sec .list-item .item .price-wrap {
+        margin:0 auto 32px;
+        font-size: 24px;
+    }
+    .pricing-sec .content2 .table th {
+        font-size: 16px;
+    }
+    .pricing-sec .content2 .table td {
+        font-size: 16px;
+    }
+    .testimonials-sec {
+        padding-top:200px;
+        padding-bottom:120px;
+    }
+    .testimonials-sec .list-item .item {
+        padding:60px 32px 80px 48px;
+    }
+    .testimonials-sec .list-item .item .user-wrap {
+        font-size: 20px;
+    }
+    .testimonials-sec .list-item .item .user-wrap .img-wrap {
+        width: 84px;
+    }
+    .testimonials-sec .list-item .item .user-wrap img {
+        width: 84px;
+    }
+    .testimonials-sec .list-item .item .rate-wrap .rate {
+        gap:8px;
+    }
+    .testimonials-sec .list-item .item .rate-wrap .rate img {
+        width: 24px;
+    }
+    .faq-sec {
+
+    }
+    .faq-sec .faq-list .item {
+        padding:32px;
+    }
+    .faq-sec .faq-list .item.active {
+        gap:24px;
+    }
+    .faq-sec .faq-list .question-wrap .question-txt-wrap .question {
+        font-size:19px;
+    }
+    .faq-sec .faq-list .answer-wrap .answer-txt-wrap .answer {
+        font-size: 15px;
+    }
+    .inquiry-sec {
+        padding-top:160px;
+        padding-bottom:160px;
+    }
+    .inquiry-sec .title-wrap .tt {
+        font-size: 40px;
+    }
+    .inquiry-sec .content1 .desc {
+        font-size:20px;
+    }
+}
+
+@media all and (max-width: 1024px) {
+    main {
+        max-width: 100%;
+    }
+
+    .sec {
+        padding:calc(var(--mb-vw) * 85) calc(var(--mb-vw) * 85);
+    }
+    .sec .cont-wrap {
+        max-width: 100%;
+        padding:0;
+    }
+
+    .title {
+        font-size: calc(var(--mb-vw) * 67);
+    }
+
+    .tt {
+        font-size: calc(var(--mb-vw) * 67);
+    }
+
+    .sub-tt {
+        font-size: 32px;
+    }
+
+    .desc {
+        font-size: 20px;
+    }
+
+    .btn {
+    }
+
+    .btn-inquiry {
+        width: calc(var(--mb-vw) * 340);
+        height: calc(var(--mb-vw) * 94);
+        font-size: calc(var(--mb-vw) * 30);
+    }
+
+    .btn-inquiry:hover {
+    }
+
+    .btn-more {
+        width: calc(var(--mb-vw) * 340);
+        height: calc(var(--mb-vw) * 94);
+        font-size: calc(var(--mb-vw) * 33);
+    }
+
+    .btn-more:hover {
+    }
+
+    .main-sec {
+        padding-top:calc(var(--mb-vw) * (332 + 122));
+        height: calc(var(--mb-vw) * 1284 + var(--mb-vw) * 122);
+        max-height: unset;
+        min-height: unset;
+
+        background: url('../img/page/main/bg/main-sec_bg.webp') no-repeat center right calc(var(--mb-vw) * -570);
+        background-size:auto 100%;
+    }
+    .main-sec .cont-wrap {
+        height: unset;
+        max-height: unset;
+        min-height: unset;
+    }
+    .main-sec .title-wrap {
+        margin:0 auto calc(var(--mb-vw) * 128);
+    }
+    .main-sec .title-wrap .tt {
+        margin:0 auto calc(var(--mb-vw) * 54);
+    }
+    .main-sec .title-wrap .sub-tt {
+        font-size: calc(var(--mb-vw) * 42);
+    }
+    .main-sec .content1 .desc {
+        font-size: calc(var(--mb-vw) * 32);
+    }
+
+    .about-sec {
+        padding-top:calc(var(--mb-vw) * 168);
+        padding-bottom:calc(var(--mb-vw) * 105);
+    }
+    .about-sec .title-wrap {
+        margin:0 auto calc(var(--mb-vw) * 57);
+    }
+    .about-sec .title-wrap .tt {
+        font-size: calc(var(--mb-vw) * 69);
+    }
+    .about-sec .content1 {
+        margin:0 auto calc(var(--mb-vw) * 122);
+    }
+    .about-sec .content1 .desc {
+        margin:0 auto calc(var(--mb-vw) * 141);
+        font-size: calc(var(--mb-vw) * 30);
+    }
+    .about-sec .content1 .inquiry-wrap .sub-tt {
+        margin:0 auto calc(var(--mb-vw) * 141);
+        font-size:calc(var(--mb-vw) * 45);
+    }
+    .about-sec .message-txt-wrap {
+        gap: calc(var(--mb-vw) * 60);
+        min-width: calc(var(--mb-vw) * 4800);
+    }
+    .about-sec .message-txt-wrap .txt {
+        font-size: calc(var(--mb-vw) * 138);
+    }
+
+    .service-sec {
+        padding-top:calc(var(--mb-vw) * 105);
+        padding-bottom:calc(var(--mb-vw) * 189);
+    }
+    .service-sec .title-wrap {
+        margin:0 auto calc(var(--mb-vw) * 112);
+    }
+    .service-sec .title-wrap .sub-tt {
+        margin:0 auto calc(var(--mb-vw) * 24);
+        font-size: calc(var(--mb-vw) * 70);
+        font-weight: bold;
+    }
+    .service-sec .title-wrap .tt {
+        font-size: calc(var(--mb-vw) * 43);
+        font-weight: normal;
+    }
+    .service-sec .list-item {
+        gap: calc(var(--mb-vw) * 67);
+    }
+    .service-sec .list-item .item {
+        width: 100%;
+        max-width: calc(var(--mb-vw) * 815);
+    }
+    .service-sec .list-item .item:nth-child(2n) {
+        margin: 0 auto;
+    }
+    .service-sec .list-item .item:nth-child(3) {
+        margin: 0 auto;
+    }
+    .service-sec .list-item .item:nth-child(4) {
+        margin: 0 auto;
+    }
+
+    .pricing-sec {
+        padidng-top:calc(var(--mb-vw) * 140);
+        padding-bottom:calc(var(--mb-vw) * 148);
+    }
+    .pricing-sec .cont-wrap {
+        overflow-x: visible;
+    }
+    .pricing-sec .content1 {
+        margin:0 auto calc(var(--mb-vw) * 110);
+        padding:0;
+        border-bottom:none;
+        overflow-x: visible;
+    }
+    .pricing-sec .list-item {
+        gap: calc(var(--mb-vw) * 30);
+    }
+    .pricing-sec .list-item .item {
+        padding:calc(var(--mb-vw) * 70) calc(var(--mb-vw) * 40) calc(var(--mb-vw) * 138) calc(var(--mb-vw) * 40);
+        width: 100%;
+        max-width: calc(var(--mb-vw) * 760);
+        border-radius: calc(var(--mb-vw) * 28);
+    }
+    .pricing-sec .list-item .item .img-wrap {
+        margin:0 auto calc(var(--mb-vw) * 14);
+    }
+    .pricing-sec .list-item .item .img-wrap img {
+        width: calc(var(--mb-vw) * 76);
+    }
+    .pricing-sec .list-item .item .service-name {
+        margin: 0 auto calc(var(--mb-vw) * 78);
+        font-size: calc(var(--mb-vw) * 46);
+    }
+    .pricing-sec .list-item .item .price-wrap {
+        margin: 0 auto calc(var(--mb-vw) * 62);
+        font-size: calc(var(--mb-vw) * 46);
+    }
+    .pricing-sec .list-item .item .desc {
+        font-size: calc(var(--mb-vw) * 27);
+    }
+    .pricing-sec .content1 .desc {
+        margin:0 auto;
+        max-width: calc(var(--mb-vw) * 760);
+        font-size: calc(var(--mb-vw) * 47);
+    }
+    .pricing-sec .content2 {
+        overflow-x: visible;
+    }
+    .pricing-sec .content2 .table-wrap {
+        margin:0 auto;
+        max-width: calc(var(--mb-vw) * 768);
+        overflow-x: visible;
+    }
+    .pricing-sec .content2 .table-wrap .scroll-wrap {
+        padding-right:calc(var(--mb-vw) * 120);
+        width: calc(var(--mb-vw) * 880);
+        overflow-x: auto;
+    }
+    .pricing-sec .content2 .table {
+        width: calc(var(--mb-vw) * 2000);
+    }
+    .pricing-sec .content2 .table th {
+        padding:calc(var(--mb-vw) * 48) calc(var(--mb-vw) * 20);
+        font-size: calc(var(--mb-vw) * 34);
+    }
+    .pricing-sec .content2 .table td {
+        padding:calc(var(--mb-vw) * 48) calc(var(--mb-vw) * 20);
+        font-size: calc(var(--mb-vw) * 34);
+    }
+    .pricing-sec .content2 .scroll-txt {
+        padding:calc(var(--mb-vw) * 16) 0 0 0;
+        font-size: calc(var(--mb-vw) * 32);
+    }
+
+    .testimonials-sec {
+        padding-top: calc(var(--mb-vw) * 170);
+        padding-bottom: calc(var(--mb-vw) * 100);
+    }
+    .testimonials-sec .title-wrap {
+        margin:0 auto calc(var(--mb-vw) * 84);
+    }
+    .testimonials-sec .title-wrap .tt {
+        font-size:calc(var(--mb-vw) * 60);
+    }
+    .testimonials-sec .content1 {
+        width: calc(var(--mb-vw) * 790);
+        overflow-x: visible;
+    }
+    .testimonials-sec .content1 .scroll-wrap {
+        padding-right:calc(var(--mb-vw) * 105);
+        width: calc(var(--mb-vw) * 895);
+        overflow-x: auto;
+    }
+    .testimonials-sec .list-item {
+        gap:calc(var(--mb-vw) * 30);
+        width: calc(var(--mb-vw) * 607 * 4);
+    }
+    .testimonials-sec .list-item.col-2 {
+        gap:calc(var(--mb-vw) * 30);
+        width: calc(var(--mb-vw) * 607 * 2);
+    }
+    .testimonials-sec .list-item.col-3 {
+        gap:calc(var(--mb-vw) * 30);
+        width: calc(var(--mb-vw) * 607 * 3);
+    }
+    .testimonials-sec .list-item.col-4 {
+        gap:calc(var(--mb-vw) * 30);
+        width: calc(var(--mb-vw) * 607 * 4);
+    }
+    .testimonials-sec .list-item.col-5 {
+        gap:calc(var(--mb-vw) * 30);
+        width: calc(var(--mb-vw) * 607 * 5);
+    }
+    .testimonials-sec .list-item.col-5 {
+        gap:calc(var(--mb-vw) * 30);
+        width: calc(var(--mb-vw) * 607 * 6);
+    }
+    .testimonials-sec .list-item .item {
+        padding: calc(var(--mb-vw) * 139) calc(var(--mb-vw) * 60) calc(var(--mb-vw) * 200) calc(var(--mb-vw) * 100);
+        width: calc(var(--mb-vw) * 607);
+        border-radius: calc(var(--mb-vw) * 48) calc(var(--mb-vw) * 48) calc(var(--mb-vw) * 148) calc(var(--mb-vw) * 48);
+        max-width: unset;
+    }
+    .testimonials-sec .list-item .item .user-wrap {
+        gap:calc(var(--mb-vw) * 30);
+        margin:0 auto calc(var(--mb-vw) * 60);
+        font-size: calc(var(--mb-vw) * 36);
+    }
+    .testimonials-sec .list-item .item .user-wrap .img-wrap {
+        width: calc(var(--mb-vw) * 158);
+    }
+    .testimonials-sec .list-item .item .user-wrap img {
+        width: calc(var(--mb-vw) * 158);
+    }
+    .testimonials-sec .list-item .item .user-wrap .user-info {
+        flex-direction: column;
+        gap:calc(var(--mb-vw) * 12);
+        width: calc(100% - (var(--mb-vw) * 158) - (var(--mb-vw) * 20));
+    }
+    .testimonials-sec .list-item .item .rate-wrap {
+        gap: calc(var(--mb-vw) * 20);
+        margin:0 auto calc(var(--mb-vw) * 48);
+    }
+    .testimonials-sec .list-item .item .rate-wrap .rate {
+        gap: calc(var(--mb-vw) * 16);
+    }
+    .testimonials-sec .list-item .item .rate-wrap .rate img {
+        width: calc(var(--mb-vw) * 43);
+    }
+    .testimonials-sec .list-item .item .rate-wrap .cnt {
+        font-size: calc(var(--mb-vw) * 21);
+    }
+    .testimonials-sec .list-item .item .desc {
+        font-size: calc(var(--mb-vw) * 23);
+    }
+
+
+    .faq-sec {
+        padding-top:calc(var(--mb-vw) * 33);
+        padding-bottom:calc(var(--mb-vw) * 87);
+    }
+    .faq-sec .title-wrap {
+        margin:0 auto calc(var(--mb-vw) * 34);
+    }
+    .faq-sec .title-wrap .tt {
+        font-size:calc(var(--mb-vw) * 48);
+    }
+    .faq-sec .content1 .tt {
+        gap:calc(var(--mb-vw) * 12);
+        margin:0 auto calc(var(--mb-vw) * 60);
+        font-size:calc(var(--mb-vw) * 36);
+    }
+    .faq-sec .content1 .tt img {
+        width: calc(var(--mb-vw) * 40);
+    }
+    .faq-sec .faq-list {
+        margin:0 auto calc(var(--mb-vw) * 140);
+    }
+    .faq-sec .faq-list .item {
+        padding: calc(var(--mb-vw) * 57) calc(var(--mb-vw) * 38);
+    }
+    .faq-sec .faq-list .item.active {
+        gap: calc(var(--mb-vw) * 48);
+    }
+    .faq-sec .faq-list .question-wrap .question-txt-wrap .question {
+        font-size: calc(var(--mb-vw) * 37);
+    }
+    .faq-sec .faq-list .answer-wrap .answer-txt-wrap .answer {
+        font-size: calc(var(--mb-vw) * 23);
+    }
+    .faq-sec .faq-list .tag-txt {
+        width: calc(var(--mb-vw) * 40);
+        height: calc(var(--mb-vw) * 40);
+        font-size: calc(var(--mb-vw) * 24);
+    }
+    .faq-sec .faq-list .question-wrap .btn-onoff {
+        width: calc(var(--mb-vw) * 32);
+        height: calc(var(--mb-vw) * 32);
+    }
+
+    .inquiry-sec {
+        padding-top: calc(var(--mb-vw) * 165);
+        padding-bottom: calc(var(--mb-vw) * 165);
+    }
+    .inquiry-sec .title-wrap {
+        margin:0 auto calc(var(--mb-vw) * 113);
+    }
+    .inquiry-sec .title-wrap .tt {
+        font-size:calc(var(--mb-vw) * 87);
+    }
+    .inquiry-sec .content1 .desc {
+        margin:0 auto calc(var(--mb-vw) * 96);
+        font-size: calc(var(--mb-vw) * 28);
+    }
+
+    .contact-sec {
+        padding-top: calc(var(--mb-vw) * 163);
+        padding-bottom: calc(var(--mb-vw) * 121);
+    }
+    .contact-sec .title-wrap {
+        margin: 0 auto calc(var(--mb-vw) * 121);
+    }
+    .contact-sec .title-wrap .tt {
+        font-size: calc(var(--mb-vw) * 90);
+    }
+    .contact-sec .content1 {
+        margin: 0 auto calc(var(--mb-vw) * 100);
+    }
+    .contact-sec .content1 .desc {
+        font-size: calc(var(--mb-vw) * 26);
+    }
+    .contact-sec .content2 .tt {
+        margin: 0 auto calc(var(--mb-vw) * 21);
+        font-size: calc(var(--mb-vw) * 39);
+    }
+    .contact-sec .content2 .btn-link {
+        margin:0 auto;
+        width: calc(var(--mb-vw) * 432);
+    }
+
+
+    .chat-buttons {
+        gap: calc(var(--mb-vw) * 24);
+        bottom: calc(var(--mb-vw) * 56);
+        right: calc(var(--mb-vw) * 32);
+    }
+    .chat-btn {
+        width: calc(var(--mb-vw) * 108);
+        height: calc(var(--mb-vw) * 108);
+    }
+    .chat-btn img {
+        width: calc(var(--mb-vw) * 72);
+        height: calc(var(--mb-vw) * 72);
+    }
+}
+@media all and (max-width: 640px) {
+
+}

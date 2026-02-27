@@ -1,0 +1,11 @@
+# 기본 인덱스 파일
+DirectoryIndex index.html
+
+# 캐싱 최적화
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+</IfModule>

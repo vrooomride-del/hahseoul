@@ -1,0 +1,14 @@
+<svg data-name="구성 요소 49 – 1" xmlns="http://www.w3.org/2000/svg" width="39.329" height="48" viewBox="0 0 39.329 48">
+    <defs>
+        <clipPath id="rga2nj8z7a">
+            <path data-name="사각형 257" style="stroke:#2e75b8;fill:transparent" d="M0 0h39.329v48H0z"/>
+        </clipPath>
+    </defs>
+    <g data-name="그룹 12" style="clip-path:url(#rga2nj8z7a)">
+        <path data-name="패스 4566" d="M11.864 53.111 8.527 46.37 1.5 49.052l9.1-23.231 10.361 4.059z" transform="translate(-.363 -6.248)" style="stroke-linecap:round;stroke-linejoin:round;stroke-width:3px;stroke:#2e75b8;fill:transparent"/>
+        <path data-name="패스 4567" d="m33.807 53.111 3.338-6.74 7.026 2.682-9.1-23.231-10.36 4.058z" transform="translate(-5.979 -6.248)" style="stroke-linecap:round;stroke-linejoin:round;stroke-width:3px;stroke:#2e75b8;fill:transparent"/>
+        <path data-name="패스 4568" d="M35.489 15.355A13.855 13.855 0 1 1 21.634 1.5a13.855 13.855 0 0 1 13.855 13.855" transform="translate(-1.882 -.363)" style="fill:#fff;stroke:#2e75b8"/>
+        <path data-name="패스 4569" d="M35.489 15.355A13.855 13.855 0 1 1 21.634 1.5a13.855 13.855 0 0 1 13.855 13.855z" transform="translate(-1.882 -.363)" style="stroke-linecap:round;stroke-linejoin:round;stroke-width:3px;stroke:#2e75b8;fill:transparent"/>
+        <path data-name="패스 4570" d="m23.351 21.512 5.239 2.754-1-5.833 4.238-4.133-5.858-.85-2.619-5.308-2.62 5.308-5.857.851 4.239 4.131-1 5.833z" transform="translate(-3.599 -1.97)" style="stroke-linecap:round;stroke-linejoin:round;stroke-width:3px;stroke:#2e75b8;fill:transparent"/>
+    </g>
+</svg>

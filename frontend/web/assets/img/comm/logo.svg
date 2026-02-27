@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="33" viewBox="0 0 252 33">
+    <g data-name="구성 요소 43 – 1">
+        <g data-name="그룹 2">
+            <g data-name="그룹 1">
+                <path data-name="사각형 1" transform="translate(60.075 22.747)" style="fill:#fff" d="M0 0h3.719v3.719H0z"/>
+                <path data-name="사각형 2" transform="translate(54.098 22.747)" style="fill:#fff" d="M0 0h3.719v3.719H0z"/>
+                <path data-name="사각형 3" transform="translate(60.075 28.459)" style="fill:#fff" d="M0 0h3.719v3.719H0z"/>
+                <path data-name="사각형 4" transform="translate(54.098 28.459)" style="fill:#fff" d="M0 0h3.719v3.719H0z"/>
+                <path data-name="패스 1" d="m214.669 0-30.637 30.556h23.894l21.223-21.223 21.223 21.223h9.334L229.149 0z" transform="translate(-170.29 1.621)" style="fill:#fff"/>
+                <path data-name="패스 2" d="m30.557 0-10.09 10.09V7.043h-5.614V15.7L0 30.556h9.334L40.017 0z" transform="translate(0 1.621)" style="fill:#fff"/>
+            </g>
+        </g>
+        <text data-name="HAH Seoul" transform="translate(99 24)" style="font-size:23px;font-family:RiaSans-Bold,Ria Sans;font-weight:700;fill:#fff"><tspan x="0" y="0">HAH Seoul</tspan></text>
+    </g>
+</svg>
